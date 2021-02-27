@@ -36,3 +36,6 @@ dotnet lambda delete-function [関数名]
 ```
 
 `help`を見る限り、stepfunctionとかのリリースもできるみたい。
+
+### 参考
+https://docs.aws.amazon.com/ja_jp/lambda/latest/dg/csharp-package-cli.html
